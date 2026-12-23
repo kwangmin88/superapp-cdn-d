@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-23T09:41:01+09:00",
+  "bundleVersion": "3.30.1",
+  "part": 4,
+  "partOf": 5,
+  "site": "https://kwangmin88.github.io/superapp-cdn-d/",
+  "manifest": "manifest_part4.json",
+  "categories": [
+    "01_자격의정석",
+    "02_공시의정석",
+    "03_수능논술의정석",
+    "04_CertAtlas_US",
+    "05_ExamPass_Asia",
+    "06_EuroCert_Master",
+    "07_GlobalPass",
+    "08_TechCert_Pro",
+    "09_LinguaPass_Global"
+  ],
+  "packCount": 1026,
+  "questionCount": 3011116,
+  "subjectCount": 26839,
+  "jsonTotalMB": 9057.5,
+  "gzipTotalBytes": 799623208,
+  "gzipTotalMB": 799.6,
+  "deployTotalBytes": 799623208,
+  "deployTotalMB": 799.6,
+  "githubPagesLimitBytes": 1000000000,
+  "headroomBytes": 200376792,
+  "headroomMB": 200.4,
+  "usagePercent": 80.0,
+  "fitsGzip": true,
+  "fits": true,
+  "perCategory": {
+    "01_자격의정석": {
+      "packs": 318,
+      "questionCount": 1073752,
+      "gzipBytes": 187168727,
+      "gzipMB": 187.2
+    },
+    "02_공시의정석": {
+      "packs": 38,
+      "questionCount": 74791,
+      "gzipBytes": 12220152,
+      "gzipMB": 12.2
+    },
+    "03_수능논술의정석": {
+      "packs": 34,
+      "questionCount": 70069,
+      "gzipBytes": 13770723,
+      "gzipMB": 13.8
+    },
+    "04_CertAtlas_US": {
+      "packs": 27,
+      "questionCount": 70250,
+      "gzipBytes": 13411522,
+      "gzipMB": 13.4
+    },
+    "05_ExamPass_Asia": {
+      "packs": 147,
+      "questionCount": 482318,
+      "gzipBytes": 205881152,
+      "gzipMB": 205.9
+    },
+    "06_EuroCert_Master": {
+      "packs": 124,
+      "questionCount": 335914,
+      "gzipBytes": 118191330,
+      "gzipMB": 118.2
+    },
+    "07_GlobalPass": {
+      "packs": 156,
+      "questionCount": 432314,
+      "gzipBytes": 154349945,
+      "gzipMB": 154.3
+    },
+    "08_TechCert_Pro": {
+      "packs": 126,
+      "questionCount": 334649,
+      "gzipBytes": 73240281,
+      "gzipMB": 73.2
+    },
+    "09_LinguaPass_Global": {
+      "packs": 56,
+      "questionCount": 137059,
+      "gzipBytes": 21389376,
+      "gzipMB": 21.4
+    }
+  }
+}
