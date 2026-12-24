@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 126,
-  "questionCount": 334649,
-  "subjectCount": 1476,
+  "packCount": 127,
+  "questionCount": 337949,
+  "subjectCount": 1481,
   "packs": [
     {
       "appSlug": "aws-pro-specialty-master",
@@ -21495,6 +21495,103 @@
       "sha256Gz": "11f32badf7c0650bb7760ab074656cf4a0dd66d0ac0ddcb9b02b9d66630b4149"
     },
     {
+      "appSlug": "us-comptia-network-plus-2027",
+      "appId": "us-comptia-network-plus-2027",
+      "packageId": "kr.workinvision.us-comptia-network-plus-2027",
+      "title": "미국 CompTIA Network+ (N10-009) — Networking Concepts 23% · Network Implementation 20% · Network Operations 19% · Network Security 14% · Network Troubleshooting 24% (5개 도메인 · 최대 90문항 · 90분 · 합격 720/100–900 · 4지선다)",
+      "subtitle": "CompTIA — CompTIA Network+ Certification Exam (N10-009, exam version V9, launch June 20, 2024): maximum of 90 questions, multiple-choice and performance-based, 90 minutes, passing score 720 on a scale of 100–900; recommended experience 9–12 months in the IT networking field. Exam objectives (Version 4.0): 1.0 Networking Concepts 23% (OSI model; networking appliances, applications and functions; cloud concepts and connectivity options; ports, protocols, services and traffic types; transmission media and transceivers; topologies, architectures and types; IPv4 addressing; evolving use cases such as SDN, VXLAN, zero trust, SASE/SSE, IaC, IPv6) · 2.0 Network Implementation 20% (routing technologies; switching technologies; wireless devices and technologies; physical installations) · 3.0 Network Operations 19% (organizational processes and procedures; network monitoring technologies; disaster recovery concepts; IPv4 and IPv6 network services; network access and management methods) · 4.0 Network Security 14% (basic network security concepts; types of attacks; security features, defense techniques and solutions) · 5.0 Network Troubleshooting 24% (troubleshooting methodology; cabling and physical interface issues; network services issues; performance issues; tools and protocols).",
+      "tagline": "미국 CompTIA가 시행하는 네트워크 자격시험 CompTIA Network+(N10-009, V9)입니다. 최대 90문항(객관식·실기형 성능기반 문항), 90분, 720/100–900점 합격이며, 출제 도메인은 Networking Concepts 23%, Network Implementation 20%, Network Operations 19%, Network Security 14%, Network Troubleshooting 24%의 5개입니다. 이 앱은 도메인별 단독 모의고사와 실전 모의고사를 제공합니다.",
+      "category": "08_TechCert_Pro",
+      "exams": [
+        {
+          "key": "netplus",
+          "name": "CompTIA Network+ (N10-009) — CompTIA: maximum of 90 questions · multiple-choice and performance-based · 90 minutes · passing score 720 on a scale of 100–900 · domains Networking Concepts 23% / Network Implementation 20% / Network Operations 19% / Network Security 14% / Network Troubleshooting 24%",
+          "short": "미국 CompTIA Network+ (N10-009)",
+          "org": "CompTIA, Inc.",
+          "subjectCount": 5,
+          "minutes": 90,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "CompTIA Network+ (N10-009) — CompTIA: maximum of 90 questions · multiple-choice and performance-based · 90 minutes · passing score 720 on a scale of 100–900 · domains Networking Concepts 23% / Network Implementation 20% / Network Operations 19% / Network Security 14% / Network Troubleshooting 24%"
+      ],
+      "subjects": [
+        {
+          "key": "netplus:CompTIA Network+ — Domain 1: Networking Concepts",
+          "exam": "netplus",
+          "name": "CompTIA Network+ — Domain 1: Networking Concepts",
+          "short": "Domain 1: Networking Concepts",
+          "no": 1,
+          "q": 759
+        },
+        {
+          "key": "netplus:CompTIA Network+ — Domain 2: Network Implementation",
+          "exam": "netplus",
+          "name": "CompTIA Network+ — Domain 2: Network Implementation",
+          "short": "Domain 2: Network Implementation",
+          "no": 2,
+          "q": 660
+        },
+        {
+          "key": "netplus:CompTIA Network+ — Domain 3: Network Operations",
+          "exam": "netplus",
+          "name": "CompTIA Network+ — Domain 3: Network Operations",
+          "short": "Domain 3: Network Operations",
+          "no": 3,
+          "q": 627
+        },
+        {
+          "key": "netplus:CompTIA Network+ — Domain 4: Network Security",
+          "exam": "netplus",
+          "name": "CompTIA Network+ — Domain 4: Network Security",
+          "short": "Domain 4: Network Security",
+          "no": 4,
+          "q": 462
+        },
+        {
+          "key": "netplus:CompTIA Network+ — Domain 5: Network Troubleshooting",
+          "exam": "netplus",
+          "name": "CompTIA Network+ — Domain 5: Network Troubleshooting",
+          "short": "Domain 5: Network Troubleshooting",
+          "no": 5,
+          "q": 792
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/us-comptia-network-plus-2027_pack.json.gz",
+      "bytes": 2878626,
+      "sha256": "79220330a7d9009e3430e3b10098afca3e9a40af5aaf7e9cb0821fddd799e13c",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T04:32:26+09:00",
+      "source": {
+        "folder": "drive:_incoming",
+        "fileId": "13Z6egxRls23sbjRStyAO5kZfQrWG28D_",
+        "modifiedTime": "2026-12-22T20:30:42.493Z",
+        "fileName": "us-comptia-network-plus-2027_pack.json",
+        "sha256": "79220330a7d9009e3430e3b10098afca3e9a40af5aaf7e9cb0821fddd799e13c",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 19931200,
+      "sha256Gz": "b902a6371fd36d0d56cde742028e4448938fab28b91c4ae66a1cacfcbae02b0d"
+    },
+    {
       "appSlug": "us-icc-code-inspection-2027",
       "appId": "us-icc-code-inspection-2027",
       "packageId": "kr.workinvision.us-icc-code-inspection-2027",
@@ -22279,11 +22376,11 @@
       "sha256Gz": "97232c2ad4bde1a55e440a3f6379b38e060ac7a7a60bf5a8acf26f450014b28f"
     }
   ],
-  "updatedAt": "2026-12-23T09:37:55+09:00",
+  "updatedAt": "2026-12-24T04:32:29+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 861,
-  "bundleVersion": "3.30.1",
+  "roundCount": 862,
+  "bundleVersion": "3.31.1",
   "cdnProfile": "gzip"
 }
