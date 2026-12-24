@@ -11,9 +11,9 @@
     "tint": "#F2F6FF",
     "onAccent": "#FFFFFF"
   },
-  "packCount": 164,
-  "questionCount": 458714,
-  "subjectCount": 1701,
+  "packCount": 168,
+  "questionCount": 471914,
+  "subjectCount": 1725,
   "packs": [
     {
       "appSlug": "asispass",
@@ -22210,6 +22210,216 @@
       "sha256Gz": "4b1e18a81aacac4ea9e9a9526a46c2ff6c9793ecb14e13f6f4e108f40810958a"
     },
     {
+      "appSlug": "ca-red-seal-floorcovering-installer-2027",
+      "appId": "ca-red-seal-floorcovering-installer-2027",
+      "packageId": "kr.workinvision.ca-red-seal-floorcovering-installer-2027",
+      "title": "캐나다 Red Seal Floorcovering Installer — Floorcovering Installer (120문항: Block A 13 · B 28 · C 26 · D 35 · E 18 · Tasks 1–18 · 4지선다 A–D · 합격 70% · 4시간 · RSOS)",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) — Red Seal Floorcovering Installer — «Exam Information — Floorcovering Installer»: 120 questions distributed as Block A Performs common occupational skills 13 (Task 1 Performs safety-related functions 2; Task 2 Uses and maintains tools and equipment 2; Task 3 Assesses floor and jobsite conditions 3; Task 4 Organizes work 2; Task 5 Installs transitions, trims and wall bases 3; Task 6 Uses communication and mentoring techniques 1) · Block B Prepares floor 28 (Task 7 Removes existing floorcovering and accessories 9; Task 8 Prepares substrate 19) · Block C Installs and repairs carpet 26 (Task 9 Installs carpet 11; Task 10 Performs custom carpet procedures 8; Task 11 Installs artificial turf 2; Task 12 Repairs carpet 5) · Block D Installs and repairs resilient flooring 35 (Task 13 Installs resilient flooring 17; Task 14 Performs custom resilient flooring procedures 12; Task 15 Repairs resilient flooring and accessories 6) · Block E Installs and services wood, laminate and floating vinyl plank flooring 18 (Task 16 Installs pre-finished solid, engineered, laminate and floating vinyl plank flooring 10; Task 17 Installs custom wood and laminate flooring 4; Task 18 Services pre-finished solid, engineered, laminate and floating vinyl plank flooring 4). All questions are four-choice (A–D); pass mark 70%; writing time four hours.",
+      "tagline": "캐나다 주간 상호인정 Red Seal 프로그램(CCDA)의 바닥재 시공자(Floorcovering Installer) 자격시험입니다. 5개 Major Work Activity와 18개 Task로 120문항을 4지선다로 출제하며 합격 70% · 4시간입니다. 공통 직무능력·공구(A 13), 바닥 준비·철거·하지처리(B 28), 카펫 시공·수선·인조잔디(C 26), 탄성재 바닥(D 35), 목재·적층재·플로팅 바닥(E 18)으로 구성됩니다.",
+      "category": "07_GlobalPass",
+      "exams": [
+        {
+          "key": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Interprovincial Standards Red Seal Program (CCDA): 120 questions — Block A 13 · B 28 · C 26 · D 35 · E 18 (Tasks 1–18) — four-choice A–D · 4 hours · 70% to pass (84 of 120) — RSOS Floorcovering Installer (147 pages)",
+          "short": "캐나다 Red Seal Floorcovering Installer (바닥재 시공자)",
+          "org": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA)",
+          "subjectCount": 5,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Red Seal Floorcovering Installer — Interprovincial Standards Red Seal Program (CCDA): 120 questions — Block A 13 · B 28 · C 26 · D 35 · E 18 (Tasks 1–18) — four-choice A–D · 4 hours · 70% to pass (84 of 120) — RSOS Floorcovering Installer (147 pages)"
+      ],
+      "subjects": [
+        {
+          "key": "floorcover:Red Seal Floorcovering Installer — Block A: Performs common occupational skills",
+          "exam": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Block A: Performs common occupational skills",
+          "short": "Block A: Performs common occupational skills",
+          "no": 1,
+          "q": 358
+        },
+        {
+          "key": "floorcover:Red Seal Floorcovering Installer — Block B: Prepares floor",
+          "exam": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Block B: Prepares floor",
+          "short": "Block B: Prepares floor",
+          "no": 2,
+          "q": 770
+        },
+        {
+          "key": "floorcover:Red Seal Floorcovering Installer — Block C: Installs and repairs carpet",
+          "exam": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Block C: Installs and repairs carpet",
+          "short": "Block C: Installs and repairs carpet",
+          "no": 3,
+          "q": 715
+        },
+        {
+          "key": "floorcover:Red Seal Floorcovering Installer — Block D: Installs and repairs resilient flooring",
+          "exam": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Block D: Installs and repairs resilient flooring",
+          "short": "Block D: Installs and repairs resilient flooring",
+          "no": 4,
+          "q": 962
+        },
+        {
+          "key": "floorcover:Red Seal Floorcovering Installer — Block E: Installs and services wood, laminate and floating vinyl plank flooring",
+          "exam": "floorcover",
+          "name": "Red Seal Floorcovering Installer — Block E: Installs and services wood, laminate and floating vinyl plank flooring",
+          "short": "Block E: Installs and services wood, laminate and floating vinyl plank flooring",
+          "no": 5,
+          "q": 495
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ca-red-seal-floorcovering-installer-2027_pack.json.gz",
+      "bytes": 3324237,
+      "sha256": "9fd7621fe9dea1bed68a630615e28e85e37e75a86bec86b9e4ea6bdca46aa7f6",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:06+09:00",
+      "source": {
+        "folder": "drive:_incoming",
+        "fileId": "1q29_3m_cOaENk73CtcRxKKcUk8_43y4b",
+        "modifiedTime": "2026-12-23T06:01:43.623Z",
+        "fileName": "ca-red-seal-floorcovering-installer-2027_pack.json",
+        "sha256": "9fd7621fe9dea1bed68a630615e28e85e37e75a86bec86b9e4ea6bdca46aa7f6",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 25073081,
+      "sha256Gz": "480afdc9224f3ced4983c6c52145683a0ccbb55fb547dde89d84209cd6d412a2"
+    },
+    {
+      "appSlug": "ca-red-seal-gasfitter-class-a-2027",
+      "appId": "ca-red-seal-gasfitter-class-a-2027",
+      "packageId": "kr.workinvision.ca-red-seal-gasfitter-class-a-2027",
+      "title": "캐나다 Red Seal Gasfitter – Class A — Interprovincial Standards Red Seal Program (CCDA) (100문항 · 4지선다 A–D · 4시간 · 합격 70 % · 7개 Major Work Activity: A Performs common occupational skills 5 · B Installs fuel piping and tubing systems 9 · C Installs venting and air supply systems 13 · D Installs controls and electrical systems 19 · E Installs and converts fuel systems, appliances and ancillary equipment 13 · F Tests and commissions fuel systems, appliances and ancillary equipment 23 · G Services fuel systems, appliances and ancillary equipment 18)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA) — «Exam Information — Gasfitter – Class A»: Each Red Seal exam's questions are developed to assess the activities laid out in the Red Seal Occupational Standard. This trade's Red Seal exam has 100 questions: A Performs common occupational skills 5 (A-1 1 · A-2 2 · A-3 2 · A-4 0) · B Installs fuel piping and tubing systems 9 (B-5 5 · B-6 4) · C Installs venting and air supply systems 13 (C-7 5 · C-8 5 · C-9 3) · D Installs controls and electrical systems 19 (D-10 4 · D-11 5 · D-12 4 · D-13 4 · D-14 2) · E Installs and converts fuel systems, appliances and ancillary equipment 13 (E-15 6 · E-16 5 · E-17 2) · F Tests and commissions fuel systems, appliances and ancillary equipment 23 (F-18 9 · F-19 14) · G Services fuel systems, appliances and ancillary equipment 18 (G-20 7 · G-21 8 · G-22 3). Question types: Knowledge and Recall 15–25% · Procedural and Application 60–70% · Critical Thinking 10–20%. Pass mark 70% · 4 hours.",
+      "tagline": "캐나다 Red Seal(적색 인장) 자격 중 Gasfitter – Class A(가스기기 시공자 A급) 종목입니다. 주거·산업·상업·기관용 연료가스 배관·튜빙, 벤팅·공기공급, 연소제어·화염감시·운전제어, 연료기기 설치·전환, 압력시험·시운전, 유지보수·해체까지 7개 Major Work Activity에서 100문항 · 4지선다 A–D · 4시간 · 합격 70%로 출제합니다.",
+      "category": "07_GlobalPass",
+      "exams": [
+        {
+          "key": "gasfittera",
+          "name": "Red Seal Gasfitter – Class A (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 100 questions · four-choice A–D · 4 hours · pass mark 70% · 7 Major Work Activities: A Performs common occupational skills 5 · B Installs fuel piping and tubing systems 9 · C Installs venting and air supply systems 13 · D Installs controls and electrical systems 19 · E Installs and converts fuel systems, appliances and ancillary equipment 13 · F Tests and commissions fuel systems, appliances and ancillary equipment 23 · G Services fuel systems, appliances and ancillary equipment 18",
+          "short": "캐나다 Red Seal Gasfitter – Class A (가스기기 A급)",
+          "org": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA)",
+          "subjectCount": 7,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Red Seal Gasfitter – Class A (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 100 questions · four-choice A–D · 4 hours · pass mark 70% · 7 Major Work Activities: A Performs common occupational skills 5 · B Installs fuel piping and tubing systems 9 · C Installs venting and air supply systems 13 · D Installs controls and electrical systems 19 · E Installs and converts fuel systems, appliances and ancillary equipment 13 · F Tests and commissions fuel systems, appliances and ancillary equipment 23 · G Services fuel systems, appliances and ancillary equipment 18"
+      ],
+      "subjects": [
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity A: Performs common occupational skills",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity A: Performs common occupational skills",
+          "short": "Major Work Activity A: Performs common occupational skills",
+          "no": 1,
+          "q": 165
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity B: Installs fuel piping and tubing systems",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity B: Installs fuel piping and tubing systems",
+          "short": "Major Work Activity B: Installs fuel piping and tubing systems",
+          "no": 2,
+          "q": 297
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity C: Installs venting and air supply systems",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity C: Installs venting and air supply systems",
+          "short": "Major Work Activity C: Installs venting and air supply systems",
+          "no": 3,
+          "q": 429
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity D: Installs controls and electrical systems",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity D: Installs controls and electrical systems",
+          "short": "Major Work Activity D: Installs controls and electrical systems",
+          "no": 4,
+          "q": 627
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity E: Installs and converts fuel systems, appliances and ancillary equipment",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity E: Installs and converts fuel systems, appliances and ancillary equipment",
+          "short": "Major Work Activity E: Installs and converts fuel systems, appliances and ancillary equipment",
+          "no": 5,
+          "q": 429
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity F: Tests and commissions fuel systems, appliances and ancillary equipment",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity F: Tests and commissions fuel systems, appliances and ancillary equipment",
+          "short": "Major Work Activity F: Tests and commissions fuel systems, appliances and ancillary equipment",
+          "no": 6,
+          "q": 759
+        },
+        {
+          "key": "gasfittera:Red Seal Gasfitter Class A — Major Work Activity G: Services fuel systems, appliances and ancillary equipment",
+          "exam": "gasfittera",
+          "name": "Red Seal Gasfitter Class A — Major Work Activity G: Services fuel systems, appliances and ancillary equipment",
+          "short": "Major Work Activity G: Services fuel systems, appliances and ancillary equipment",
+          "no": 7,
+          "q": 594
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ca-red-seal-gasfitter-class-a-2027_pack.json.gz",
+      "bytes": 4450097,
+      "sha256": "00a7185b5bc170246ff70a7b2c62e090bc36c2f837b123f9acfc20507fbc246a",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:06+09:00",
+      "source": {
+        "folder": "drive:_incoming",
+        "fileId": "1JpbG9JFUYLET_lsg2Dh4NcYEOta0K2yA",
+        "modifiedTime": "2026-12-23T08:23:19.291Z",
+        "fileName": "ca-red-seal-gasfitter-class-a-2027_pack.json",
+        "sha256": "00a7185b5bc170246ff70a7b2c62e090bc36c2f837b123f9acfc20507fbc246a",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 28787214,
+      "sha256Gz": "de7ef0e6af312b181f05b7db5933a104b552f65cf5c21ea09107e37ac189785e"
+    },
+    {
       "appSlug": "ca-red-seal-mobile-crane-operator-2027",
       "appId": "ca-red-seal-mobile-crane-operator-2027",
       "packageId": "kr.workinvision.ca-red-seal-mobile-crane-operator-2027",
@@ -22321,6 +22531,216 @@
       "encoding": "gzip",
       "bytesRaw": 26235274,
       "sha256Gz": "ee39cd5d3eadf7ddd3991cd68bcbb5fcadde720a104932bc47f137fb08411dec"
+    },
+    {
+      "appSlug": "ca-red-seal-sprinkler-fitter-2027",
+      "appId": "ca-red-seal-sprinkler-fitter-2027",
+      "packageId": "kr.workinvision.ca-red-seal-sprinkler-fitter-2027",
+      "title": "캐나다 Red Seal Sprinkler Fitter — Interprovincial Standards Red Seal Program (CCDA) (120문항 · 4지선다 A–D · 4시간 · 합격 70 % · 5개 Major Work Activity: A Performs common occupational skills 25 · B Installs water supply 18 · C Installs piping 32 · D Installs and lays out fire protection systems and devices 26 · E Inspects, tests and maintains fire protection systems 19)",
+      "subtitle": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA): «Red Seal Occupational Standard — Sprinkler Fitter» (RSOS 2017) and «Exam Information — Sprinkler Fitter»: 120 questions, four-choice A–D, Knowledge and Recall 10–20% · Procedural and Application 75–85% · Critical Thinking <10%; Exam Breakdown — A Performs common occupational skills 25 (A-1 5 · A-2 6 · A-3 8 · A-4 4 · A-5 2) · B Installs water supply 18 (B-6 3 · B-7 7 · B-8 5 · B-9 3) · C Installs piping 32 (C-10 9 · C-11 11 · C-12 12) · D Installs and lays out fire protection systems and devices 26 (D-13 15 · D-14 4 · D-15 3 · D-16 4) · E Inspects, tests and maintains fire protection systems 19 (E-17 10 · E-18 9); pass mark 70%, four hours (Red Seal Exam Preparation Guide).",
+      "tagline": "캐나다 주간표준 Red Seal Program(CCDA)의 Sprinkler Fitter(스프링클러 설비기사) 자격시험입니다. 물 공급 배관, 소방펌프·소방대 연결구, 배관 제작·설치, 습식·건식·준비작동·딜루지·수관 설비, 전용 소화설비와 감지·경보기기, 점검·시험·정비(ITM)를 5개 Major Work Activity(18 Tasks)로 다루며, 120문항 · 4지선다 A–D · 4시간 · 합격 70 %로 출제합니다.",
+      "category": "07_GlobalPass",
+      "exams": [
+        {
+          "key": "sff",
+          "name": "Red Seal Sprinkler Fitter (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 120 questions · four-choice A–D · 4 hours · pass mark 70% · 5 Major Work Activities: A Performs common occupational skills 25 · B Installs water supply 18 · C Installs piping 32 · D Installs and lays out fire protection systems and devices 26 · E Inspects, tests and maintains fire protection systems 19",
+          "short": "캐나다 Red Seal Sprinkler Fitter (스프링클러 설비기사)",
+          "org": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA)",
+          "subjectCount": 5,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Red Seal Sprinkler Fitter (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 120 questions · four-choice A–D · 4 hours · pass mark 70% · 5 Major Work Activities: A Performs common occupational skills 25 · B Installs water supply 18 · C Installs piping 32 · D Installs and lays out fire protection systems and devices 26 · E Inspects, tests and maintains fire protection systems 19"
+      ],
+      "subjects": [
+        {
+          "key": "sff:Red Seal Sprinkler Fitter — Major Work Activity A: Performs common occupational skills",
+          "exam": "sff",
+          "name": "Red Seal Sprinkler Fitter — Major Work Activity A: Performs common occupational skills",
+          "short": "Major Work Activity A: Performs common occupational skills",
+          "no": 1,
+          "q": 688
+        },
+        {
+          "key": "sff:Red Seal Sprinkler Fitter — Major Work Activity B: Installs water supply",
+          "exam": "sff",
+          "name": "Red Seal Sprinkler Fitter — Major Work Activity B: Installs water supply",
+          "short": "Major Work Activity B: Installs water supply",
+          "no": 2,
+          "q": 495
+        },
+        {
+          "key": "sff:Red Seal Sprinkler Fitter — Major Work Activity C: Installs piping",
+          "exam": "sff",
+          "name": "Red Seal Sprinkler Fitter — Major Work Activity C: Installs piping",
+          "short": "Major Work Activity C: Installs piping",
+          "no": 3,
+          "q": 880
+        },
+        {
+          "key": "sff:Red Seal Sprinkler Fitter — Major Work Activity D: Installs and lays out fire protection systems and devices",
+          "exam": "sff",
+          "name": "Red Seal Sprinkler Fitter — Major Work Activity D: Installs and lays out fire protection systems and devices",
+          "short": "Major Work Activity D: Installs and lays out fire protection systems and devices",
+          "no": 4,
+          "q": 715
+        },
+        {
+          "key": "sff:Red Seal Sprinkler Fitter — Major Work Activity E: Inspects, tests and maintains fire protection systems",
+          "exam": "sff",
+          "name": "Red Seal Sprinkler Fitter — Major Work Activity E: Inspects, tests and maintains fire protection systems",
+          "short": "Major Work Activity E: Inspects, tests and maintains fire protection systems",
+          "no": 5,
+          "q": 522
+        }
+      ],
+      "subjectCount": 5,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ca-red-seal-sprinkler-fitter-2027_pack.json.gz",
+      "bytes": 3300547,
+      "sha256": "27b239f36df69aa3e6b8f2c94a476393a9e45588a5603c75547868e201b262c7",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:06+09:00",
+      "source": {
+        "folder": "drive:_incoming",
+        "fileId": "1GgfxPaSotwLeKgLzCC9QxzLUGu7Lf9cM",
+        "modifiedTime": "2026-12-23T07:31:15.248Z",
+        "fileName": "ca-red-seal-sprinkler-fitter-2027_pack.json",
+        "sha256": "27b239f36df69aa3e6b8f2c94a476393a9e45588a5603c75547868e201b262c7",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 23693350,
+      "sha256Gz": "50116124b813ff856a6ed9892dfcec9a8d6272c9680cd3a97b38ee12cc669e98"
+    },
+    {
+      "appSlug": "ca-red-seal-steamfitter-pipefitter-2027",
+      "appId": "ca-red-seal-steamfitter-pipefitter-2027",
+      "packageId": "kr.workinvision.ca-red-seal-steamfitter-pipefitter-2027",
+      "title": "캐나다 Red Seal Steamfitter/Pipefitter (배관·증기 설비기사) — Interprovincial Standards Red Seal Program (CCDA): 130문항 · 4지선다 A–D · 4시간 · 합격 70% · 7개 MWA: A 16 · B 29 · C 15 · D 24 · E 27 · F 8 · G 11 · Tasks A-1~G-26",
+      "subtitle": "Interprovincial Standards Red Seal Program (CCDA) «Exam Information — Steamfitter/Pipefitter» — this trade's Red Seal exam has 130 questions; four-choice A–D; question types Knowledge and Recall 35–45%, Procedural and Application 45–55%, Critical Thinking <10%; «Examination Weightings» A 13% · B 22% · C 12% · D 18% · E 21% · F 6% · G 8%; «Red Seal Exam Preparation Guide» pass mark 70%, four hours; 7 Major Work Activities and 26 Tasks (A-1 … G-26); RSOS (327 pages).",
+      "tagline": "캐나다 Red Seal(주간 상호인정 자격) Steamfitter/Pipefitter 종목입니다. 130문항 4지선다(A–D) · 4시간 · 합격 70%로 시행하며, 7개 MWA(공통 직무기술 16 · 배관 제작·설치 29 · 양중·리깅 15 · 저압·고압 증기 및 응축수 24 · 난방·냉방·공정 배관 27 · 재생에너지 8 · 시운전·인수 11)와 26개 Task로 출제됩니다.",
+      "category": "07_GlobalPass",
+      "exams": [
+        {
+          "key": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 130 questions · four-choice A–D · 4 hours · pass mark 70% · 7 Major Work Activities: A Performs common occupational skills 16 · B Performs layout, fabrication and piping installation 29 · C Performs rigging, hoisting, lifting and positioning 15 · D Installs, tests, maintains, troubleshoots and repairs low and high pressure steam and condensate systems 24 · E Installs, tests, maintains, troubleshoots and repairs heating, cooling and process piping systems 27 · F Installs, tests, maintains, troubleshoots and repairs renewable energy systems 8 · G Performs commissioning, start-up and turnover 11",
+          "short": "캐나다 Red Seal Steamfitter/Pipefitter (배관·증기 설비기사)",
+          "org": "Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship (CCDA)",
+          "subjectCount": 7,
+          "minutes": 240,
+          "pass": null
+        }
+      ],
+      "examNames": [
+        "Red Seal Steamfitter/Pipefitter (Interprovincial Standards Red Seal Program — Canadian Council of Directors of Apprenticeship) — 130 questions · four-choice A–D · 4 hours · pass mark 70% · 7 Major Work Activities: A Performs common occupational skills 16 · B Performs layout, fabrication and piping installation 29 · C Performs rigging, hoisting, lifting and positioning 15 · D Installs, tests, maintains, troubleshoots and repairs low and high pressure steam and condensate systems 24 · E Installs, tests, maintains, troubleshoots and repairs heating, cooling and process piping systems 27 · F Installs, tests, maintains, troubleshoots and repairs renewable energy systems 8 · G Performs commissioning, start-up and turnover 11"
+      ],
+      "subjects": [
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity A: Performs common occupational skills",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity A: Performs common occupational skills",
+          "short": "MWA A: Performs common occupational skills",
+          "no": 1,
+          "q": 406
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity B: Performs layout, fabrication and piping installation",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity B: Performs layout, fabrication and piping installation",
+          "short": "MWA B: Performs layout, fabrication and piping installation",
+          "no": 2,
+          "q": 736
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity C: Performs rigging, hoisting, lifting and positioning",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity C: Performs rigging, hoisting, lifting and positioning",
+          "short": "MWA C: Performs rigging, hoisting, lifting and positioning",
+          "no": 3,
+          "q": 381
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity D: Installs, tests, maintains, troubleshoots and repairs low and high pressure steam and condensate systems",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity D: Installs, tests, maintains, troubleshoots and repairs low and high pressure steam and condensate systems",
+          "short": "MWA D: Installs, tests, maintains, troubleshoots and repairs low and high pressure steam and condensate systems",
+          "no": 4,
+          "q": 609
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity E: Installs, tests, maintains, troubleshoots and repairs heating, cooling and process piping systems",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity E: Installs, tests, maintains, troubleshoots and repairs heating, cooling and process piping systems",
+          "short": "MWA E: Installs, tests, maintains, troubleshoots and repairs heating, cooling and process piping systems",
+          "no": 5,
+          "q": 686
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity F: Installs, tests, maintains, troubleshoots and repairs renewable energy systems",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity F: Installs, tests, maintains, troubleshoots and repairs renewable energy systems",
+          "short": "MWA F: Installs, tests, maintains, troubleshoots and repairs renewable energy systems",
+          "no": 6,
+          "q": 203
+        },
+        {
+          "key": "sfp:Red Seal Steamfitter/Pipefitter — Major Work Activity G: Performs commissioning, start-up and turnover",
+          "exam": "sfp",
+          "name": "Red Seal Steamfitter/Pipefitter — Major Work Activity G: Performs commissioning, start-up and turnover",
+          "short": "MWA G: Performs commissioning, start-up and turnover",
+          "no": 7,
+          "q": 279
+        }
+      ],
+      "subjectCount": 7,
+      "questionCount": 3300,
+      "choiceCount": 4,
+      "years": [
+        2027
+      ],
+      "roundCount": 1,
+      "answerDistribution": {
+        "1": 825,
+        "2": 825,
+        "3": 825,
+        "4": 825
+      },
+      "file": "packs/ca-red-seal-steamfitter-pipefitter-2027_pack.json.gz",
+      "bytes": 2746873,
+      "sha256": "a81becf2e330d422f56d39b272c8a5bce4a0d90c5a28967a704bf17eb9b79073",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T14:19:06+09:00",
+      "source": {
+        "folder": "drive:_incoming",
+        "fileId": "1zpP0C0D9ghc3rKCUxK2dbtLDFN-B7s_1",
+        "modifiedTime": "2026-12-23T06:38:15.253Z",
+        "fileName": "ca-red-seal-steamfitter-pipefitter-2027_pack.json",
+        "sha256": "a81becf2e330d422f56d39b272c8a5bce4a0d90c5a28967a704bf17eb9b79073",
+        "normalized": true,
+        "normalizationVersion": "1.1.0",
+        "normalizationFixes": [],
+        "quarantined": 0
+      },
+      "encoding": "gzip",
+      "bytesRaw": 22362287,
+      "sha256Gz": "fe33d00922528cf5e5b64522b4159d87623a31a6e3db4a8ac6b8ce4135e51be1"
     },
     {
       "appSlug": "ca-red-seal-agri-equipment-tech-2027",
@@ -26175,11 +26595,11 @@
       "sha256Gz": "7c29a1014e2a64b6f0d059329c3bfa991183f8711878d8765c613cdbfde07382"
     }
   ],
-  "updatedAt": "2026-12-24T04:32:29+09:00",
+  "updatedAt": "2026-12-24T14:19:20+09:00",
   "categoryNo": 7,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
-  "roundCount": 627,
-  "bundleVersion": "3.31.1",
+  "roundCount": 631,
+  "bundleVersion": "3.32.1",
   "cdnProfile": "gzip"
 }

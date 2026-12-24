@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T04:37:19+09:00",
-  "bundleVersion": "3.31.1",
+  "generatedAt": "2026-12-24T14:22:04+09:00",
+  "bundleVersion": "3.32.1",
   "part": 4,
   "partOf": 5,
   "site": "https://kwangmin88.github.io/superapp-cdn-d/",
@@ -16,26 +16,26 @@
     "08_TechCert_Pro",
     "09_LinguaPass_Global"
   ],
-  "packCount": 1042,
-  "questionCount": 3054364,
-  "subjectCount": 28188,
-  "jsonTotalMB": 9685.3,
-  "gzipTotalBytes": 880683673,
-  "gzipTotalMB": 880.7,
-  "deployTotalBytes": 880683673,
-  "deployTotalMB": 880.7,
+  "packCount": 1060,
+  "questionCount": 3127054,
+  "subjectCount": 28806,
+  "jsonTotalMB": 10122.4,
+  "gzipTotalBytes": 915214957,
+  "gzipTotalMB": 915.2,
+  "deployTotalBytes": 915214957,
+  "deployTotalMB": 915.2,
   "githubPagesLimitBytes": 1000000000,
-  "headroomBytes": 119316327,
-  "headroomMB": 119.3,
-  "usagePercent": 88.1,
+  "headroomBytes": 84785043,
+  "headroomMB": 84.8,
+  "usagePercent": 91.5,
   "fitsGzip": true,
   "fits": true,
   "perCategory": {
     "01_자격의정석": {
-      "packs": 310,
-      "questionCount": 1037968,
-      "gzipBytes": 178949548,
-      "gzipMB": 178.9
+      "packs": 318,
+      "questionCount": 1080146,
+      "gzipBytes": 188441230,
+      "gzipMB": 188.4
     },
     "02_공시의정석": {
       "packs": 38,
@@ -51,27 +51,27 @@
     },
     "04_CertAtlas_US": {
       "packs": 29,
-      "questionCount": 76682,
-      "gzipBytes": 16456723,
-      "gzipMB": 16.5
+      "questionCount": 74194,
+      "gzipBytes": 14029426,
+      "gzipMB": 14.0
     },
     "05_ExamPass_Asia": {
-      "packs": 154,
-      "questionCount": 505418,
-      "gzipBytes": 236049598,
-      "gzipMB": 236.0
+      "packs": 156,
+      "questionCount": 512018,
+      "gzipBytes": 237455520,
+      "gzipMB": 237.5
     },
     "06_EuroCert_Master": {
-      "packs": 130,
-      "questionCount": 355714,
-      "gzipBytes": 138398112,
-      "gzipMB": 138.4
+      "packs": 134,
+      "questionCount": 368914,
+      "gzipBytes": 150637335,
+      "gzipMB": 150.6
     },
     "07_GlobalPass": {
-      "packs": 164,
-      "questionCount": 458714,
-      "gzipBytes": 187330534,
-      "gzipMB": 187.3
+      "packs": 168,
+      "questionCount": 471914,
+      "gzipBytes": 201152288,
+      "gzipMB": 201.2
     },
     "08_TechCert_Pro": {
       "packs": 127,

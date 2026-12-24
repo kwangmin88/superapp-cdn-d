@@ -22376,11 +22376,11 @@
       "sha256Gz": "97232c2ad4bde1a55e440a3f6379b38e060ac7a7a60bf5a8acf26f450014b28f"
     }
   ],
-  "updatedAt": "2026-12-24T04:32:29+09:00",
+  "updatedAt": "2026-12-24T14:19:20+09:00",
   "categoryNo": 8,
   "basePath": "packs/",
   "generatedBy": "tools/superapp-ingest",
   "roundCount": 862,
-  "bundleVersion": "3.31.1",
+  "bundleVersion": "3.32.1",
   "cdnProfile": "gzip"
 }
